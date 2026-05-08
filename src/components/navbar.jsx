@@ -1,8 +1,10 @@
+import { Link } from 'react-router-dom';
+
 const Navbar = () => {
   return (
     <nav style={{ display: 'flex', justifyContent: 'flex-end', padding: '20px', gap: '20px', borderBottom: '1px solid black' }}>
-    <a href="/">Home</a>
-    <a href="/owner">Owner</a>
+    <Link to="/">Home</Link>
+    <Link to="/owner">Owner</Link>
     </nav>
   );
 };
